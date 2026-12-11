@@ -1,0 +1,8 @@
+# Runtime
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pipecat-ai[google,elevenlabs,silero,websocket]==1.17.0
+SQLAlchemy==2.1.9
+pydantic==2.14.4
+pydantic-settings==2.16.3
+tzdata==2026.6   # IANA zone data (needed on Windows for Asia/Kolkata)

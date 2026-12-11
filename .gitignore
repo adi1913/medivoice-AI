@@ -1,0 +1,28 @@
+# Dependencies & builds
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets — never commit real keys
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Local data
+backend/app/data/*.db*
+e2e/*.png
+
+# Logs / editor
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
